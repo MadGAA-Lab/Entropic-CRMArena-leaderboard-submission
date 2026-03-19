@@ -3,9 +3,9 @@ agentbeats_id = "019ba211-13b7-7e83-9086-c8015a5e4957"
 env = { OPENAI_API_KEY = "${OPENAI_API_KEY}" }
 
 [[participants]]
-agentbeats_id = "<purple_agent_id>"
+agentbeats_id = "019d0726-1a18-7493-8ce8-acf6f46af2bf"
 name = "agent"
-env = { OPENAI_API_KEY = "${OPENAI_API_KEY}" }
+env = { OPENAI_API_KEY = "${OPENAI_API_KEY}", ANTHROPIC_API_KEY = "${ANTHROPIC_API_KEY}", NEBIUS_API_KEY = "${NEBIUS_API_KEY}" }
 
 [config]
 # task_limit is optional - for quick validations only
