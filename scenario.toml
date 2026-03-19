@@ -3,8 +3,8 @@ agentbeats_id = "019ba211-13b7-7e83-9086-c8015a5e4957"
 env = { OPENAI_API_KEY = "${OPENAI_API_KEY}" }
 
 [[participants]]
-agentbeats_id = "019d0726-1a18-7493-8ce8-acf6f46af2bf"
-name = "agent"
+agentbeats_id = "019d0747-e8ee-75e2-a899-3a0ac4d0afc8"
+name = "MadGAA-Lab-CRM-Agent-Phase2"
 env = { OPENAI_API_KEY = "${OPENAI_API_KEY}", ANTHROPIC_API_KEY = "${ANTHROPIC_API_KEY}", NEBIUS_API_KEY = "${NEBIUS_API_KEY}" }
 
 [config]
