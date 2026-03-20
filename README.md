@@ -4,6 +4,33 @@
 
 This leaderboard evaluates purple agents against the [Entropic CRMArena](https://github.com/rkstu/entropic-crmarenapro) green agent benchmark.
 
+## Required GitHub Secrets & Variables
+
+Participants must configure the following in their fork under **Settings → Secrets and variables → Actions**.
+
+### API Keys
+
+| Variable | Purpose | Required |
+|---|---|---|
+| `OPENAI_API_KEY` | Key for the **primary** provider | At least one |
+| `OPENAI_CHEAP_API_KEY` | Key for the **cheap** provider | Optional |
+
+### Base URL Overrides
+
+| Variable | Default | Description |
+|---|---|---|
+| `LLM_PRIMARY_BASE_URL` | _(OpenAI)_ | Base URL for the primary provider, e.g. `https://api.anthropic.com/v1` |
+| `LLM_CHEAP_BASE_URL` | _(OpenAI)_ | Base URL for the cheap provider, e.g. `https://api.studio.nebius.com/v1` |
+
+### Model Overrides
+
+| Variable | Default | Description |
+|---|---|---|
+| `LLM_PRIMARY_MODEL` | `claude-sonnet-4-6` | Model for primary (expensive) calls |
+| `LLM_CHEAP_MODEL` | `claude-haiku-4-5` | Model for cheap/fast calls |
+
+---
+
 ## Benchmark Configuration
 
 | Parameter | Value | Description |
@@ -159,3 +186,4 @@ ds = load_dataset("your-org/benchmark-run-records",
 # Or use DuckDB for SQL queries
 import duckdb
 duckdb.sql("SELECT * FROM 'hf://datasets/your-org/benchmark-run-records/data/*/*.json'")
+```
