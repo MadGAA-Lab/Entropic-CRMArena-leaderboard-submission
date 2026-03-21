@@ -11,4 +11,4 @@ env = { OPENAI_PRIMARY_API_KEY = "${OPENAI_PRIMARY_API_KEY}", OPENAI_CHEAP_API_K
 # task_limit is optional - for quick validations only
 # If omitted or not set, runs ALL 2,140 tasks (full benchmark)
 # Example: task_limit = 10 for quick testing
-task_limit = 5
+task_limit = 20
